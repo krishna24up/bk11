@@ -1,6 +1,8 @@
 // ================= LOAD ENV =================
 require("dotenv").config();
-
+app.get("/", (req, res) => {
+    res.send("Backend Running Successfully ");
+});
 // ================= IMPORTS =================
 const express = require("express");
 const mongoose = require("mongoose");
